@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoEscola - Projeto Agrinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌱 EcoEscola</h1>
+        <p>Pequenas atitudes podem transformar o futuro do planeta.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- INTRODUÇÃO -->
+        <section class="card destaque">
+            <h2>🌍 Nossa Missão</h2>
+            <p>
+                A EcoEscola incentiva práticas sustentáveis dentro e fora da sala de aula,
+                promovendo conscientização ambiental e responsabilidade com os recursos naturais.
+            </p>
+        </section>
+
+        <!-- ÁGUA -->
+        <section class="card">
+            <h2>💧 Economia de Água</h2>
+            <p>
+                Economizar água é essencial para preservar a vida no planeta.
+                Nossa escola reutiliza água da chuva para a horta e incentiva
+                hábitos conscientes entre os alunos.
+            </p>
+        </section>
+
+        <!-- ENERGIA -->
+        <section class="card">
+            <h2>⚡ Energia Sustentável</h2>
+            <p>
+                Utilizamos iluminação LED e aproveitamos ao máximo a luz natural,
+                reduzindo o consumo de energia e ajudando o meio ambiente.
+            </p>
+        </section>
+
+        <!-- RECICLAGEM -->
+        <section class="card">
+            <h2>♻️ Reciclagem e Compostagem</h2>
+            <p>
+                A separação correta do lixo ajuda na reciclagem e diminui a poluição.
+                Os resíduos orgânicos são transformados em adubo para a nossa horta escolar.
+            </p>
+        </section>
+
+        <!-- SIMULADOR -->
+        <section class="simulador-box">
+            <h2>📊 Simulador de Impacto Ambiental</h2>
+
+            <p class="sub-simulador">
+                Descubra como pequenas ações podem gerar grandes resultados em 1 ano.
+            </p>
+
+            <div class="controle-grupo">
+                <label for="papeis">
+                    Folhas economizadas por aluno:
+                </label>
+
+                <input type="range" id="papeis" min="0" max="500" value="100" step="10">
+
+                <span id="val-papeis" class="badge">
+                    100 folhas
+                </span>
+            </div>
+
+            <div class="controle-grupo">
+                <label for="leds">
+                    Lâmpadas trocadas por LED:
+                </label>
+
+                <input type="range" id="leds" min="0" max="50" value="10" step="1">
+
+                <span id="val-leds" class="badge">
+                    10 lâmpadas
+                </span>
+            </div>
+
+            <div class="resultados">
+                <h3>🌿 Resultado da Escola</h3>
+
+                <div class="grid-resultados">
+
+                    <div class="res-card">
+                        <span class="icon">🌳</span>
+                        <h4 id="res-arvores">0</h4>
+                        <p>Árvores preservadas</p>
+                    </div>
+
+                    <div class="res-card">
+                        <span class="icon">⚡</span>
+                        <h4 id="res-energia">0 kWh</h4>
+                        <p>Energia economizada</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NOVA SEÇÃO -->
+        <section class="card desafio">
+            <h2>🏆 Desafio Verde da Semana</h2>
+
+            <p>
+                Cada turma deverá plantar uma muda, reutilizar materiais recicláveis
+                em atividades criativas ou reduzir o uso de papel durante a semana.
+            </p>
+
+            <button class="btn-verde">
+                Participar do Desafio
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>🌱 Projeto EcoEscola - Concurso Agrinho 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
